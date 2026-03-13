@@ -1,0 +1,3589 @@
+{
+  "tables": [
+    {
+      "id": "tblTwuu9RbMkGMNjO",
+      "name": "Customers",
+      "primaryFieldId": "fldKr8tnDWiQsLBON",
+      "fields": [
+        {
+          "type": "multilineText",
+          "id": "fldKr8tnDWiQsLBON",
+          "name": "Name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldM14Ygt8QRV5aks",
+          "name": "Company name"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "client"
+          },
+          "id": "fldnMam6UP4Jv2pqR",
+          "name": "Created date"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldjMnhtKHFCTp0Lr",
+          "name": "Street address"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld6CchViHpvPRljN",
+          "name": "Invoice address"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldJfFUlYgXVtCUXt",
+          "name": "City"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldlM3Qs1U5BfLyOh",
+          "name": "State"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld7nkYxdRdosLeJK",
+          "name": "Country"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldfqir563WDQA4ar",
+          "name": "Zip"
+        },
+        {
+          "type": "phoneNumber",
+          "id": "fldtIgfizmzny6eHt",
+          "name": "Phone"
+        },
+        {
+          "type": "email",
+          "id": "fldnTPL1CCxAeEqdK",
+          "name": "Email"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblHXs4TwqaLX6dwo",
+            "isReversed": false,
+            "prefersSingleRecordLink": false
+          },
+          "id": "fldNRvySraZ8u57eR",
+          "name": "Invoices"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selTAel3xo9LHPOU6",
+                "name": "1 month",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selu7bDzulsVzgYIt",
+                "name": "2 months",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selPex4djYpASeEzv",
+                "name": "3 months",
+                "color": "tealLight2"
+              },
+              {
+                "id": "sel0dympSRrI2Pw7k",
+                "name": "6 months",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selMUtraw1OWTFJWc",
+                "name": "12 months",
+                "color": "yellowLight2"
+              }
+            ]
+          },
+          "id": "fldWInRCTF7cicEum",
+          "name": "Recurring invoice interval"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldphPwX9OvgttCoe",
+          "name": "# months interval"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldOnurWjqNeQsixc",
+          "name": "Recurring from date"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "local",
+              "format": "l"
+            }
+          },
+          "id": "fldKQquHbRzX9qV7J",
+          "name": "Recurring end date"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblHXs4TwqaLX6dwo",
+            "isReversed": false,
+            "prefersSingleRecordLink": true
+          },
+          "id": "fldCL3A4hxOSphV5F",
+          "name": "Recurring invoice template"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldODrE3aGxgwd0n4",
+          "name": "Recurring invoice template record ID"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldmjwBsW2Y3xSP9Q",
+          "name": "\ud83d\udd16 Generate recurring invoice"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "sel8fxQ1hvMkNmT4n",
+                "name": "Due on receipt",
+                "color": "redLight1"
+              },
+              {
+                "id": "selhjzdAnI8BLs7uX",
+                "name": "Net 15",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selrHNe2in7q5KgtI",
+                "name": "Net 30",
+                "color": "cyanDark1"
+              }
+            ]
+          },
+          "id": "fldNcJ1VGiHmr3Dn2",
+          "name": "Recurring payment terms"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldiD2WkknliWkD9y",
+          "name": "Autosend recurring invoices"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selPn9IdZgGqQPTqQ",
+                "name": "Stripe payment link",
+                "color": "purpleBright"
+              },
+              {
+                "id": "selxVdnInDk9RhpTH",
+                "name": "Bank transfer",
+                "color": "cyanLight1"
+              }
+            ]
+          },
+          "id": "fldIhLUowssfiOmZF",
+          "name": "Payment method"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldintYoWzqMoVlqk",
+          "name": "Can generate recurring invoice?"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldXNbIvECUqwJauA",
+          "name": "Today matches recurring date?"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld1zNOb0KvrYiJye",
+          "name": "\ud83d\udea6 Recurring invoice status"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldQLBV9OJLhNHbK5",
+          "name": "Stripe Customer ID"
+        },
+        {
+          "type": "email",
+          "id": "fldezGo09Adnq7oi4",
+          "name": "Invoice CC email addresses"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld1ddw1oLRk6Ala8",
+          "name": "Edit customer URL"
+        },
+        {
+          "type": "url",
+          "id": "fldblEdPnc9DSGPZy",
+          "name": "[Edit customer]"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld92K0eOZnR89XLB",
+          "name": "Last sent invoice"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldbm3szOkggdpFyY",
+          "name": "Last recurring invoice date"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldQQclbk3YshwSnC",
+          "name": "Next recurring invoice date in sequence"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldLSxRZ0AAFqTEzU",
+          "name": "How long until next recurring invoice?"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld4fB2ozK7iwdwgl",
+          "name": "Customer record ID"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldxa2LNmkruNZHN3",
+          "name": "Last autogenerated invoice record ID"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldllubBfEiMrg76j",
+          "name": "Next recurring invoice date"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldxrt1M1aRNSzNx8",
+          "name": "Transactions"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldJPs2cekhUN5DfF",
+          "name": "Customer of Division"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldReoj0JEtZELcoA",
+          "name": "Customer Forecasts"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldxEM0jtvUHIqQoC",
+          "name": "Woocommerce customer ID"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldcrfPAi8gehHmBD",
+          "name": "Title"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selDgaxTGxgUYaSpS",
+                "name": "Manual",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selwHyso7KPMeJDOD",
+                "name": "Stripe",
+                "color": "purpleBright"
+              },
+              {
+                "id": "selhL8BYMcglIlWYQ",
+                "name": "WooCommerce",
+                "color": "pinkDark1"
+              }
+            ]
+          },
+          "id": "fldImOtHnjwV9gFM9",
+          "name": "Forecast sources"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldSyKssKffsHTiH5",
+          "name": "First Name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldNAJFzym3bMG9mF",
+          "name": "Last Name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldOC6SWJLLamFIOU",
+          "name": "Deals"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldgnUTGDw1M6QBVG",
+          "name": "Woocommerce billing last name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldjB3xkdbDO13ln6",
+          "name": "Woocommerce billing first name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldpF0cNKIVDqAmky",
+          "name": "Stripe Customer First Name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld1ahglAwePAqhIO",
+          "name": "Stripe Customer Last Name"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldFaD0bvZ5D6NnAs",
+          "name": "Woocommerce full name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldEfC5GXoJLWHDOa",
+          "name": "Woocommerce billing company"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldAsnQR6rlSYe5Qm",
+          "name": "Stripe full name"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldQmkAOtAtvsRP3c",
+          "name": "Full name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldb2nWjtAq5B63an",
+          "name": "Name (Backup)"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldG1hscvqxkd8An2",
+          "name": "New name formula"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldQfG1bzultEt6i1",
+          "name": "= First name"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldednu7G5op0CUiu",
+          "name": "= Last name"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldZO6qtDtiW15g8p",
+          "name": "Toggle copy fields"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldJpHyqzLyhfByd2",
+          "name": "\u2699\ufe0f Fields to copy"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selFORMULADEFAULT",
+                "name": "Yes",
+                "color": "grayLight2"
+              }
+            ]
+          },
+          "id": "fldYzbfGAFnYnAlKS",
+          "name": "\ud83d\udd16 Copy fields"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldBcq6XrFnbGNSFW",
+          "name": "\u2139\ufe0f Forecast sources (Unique)"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 2
+          },
+          "id": "fldh9PiAvanKLp9vK",
+          "name": "Total invoiced in last 90 days"
+        },
+        {
+          "type": "currency",
+          "options": {
+            "precision": 2,
+            "symbol": "$"
+          },
+          "id": "fldBwTToufcAFjixQ",
+          "name": "Total forecast in next 90 days"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld2mSmP9Nzz52gyc",
+          "name": "Most recently invoiced by division"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fld7wVVgNVmWa49jI",
+          "name": "Invoice count in last 90 days"
+        },
+        {
+          "type": "currency",
+          "options": {
+            "precision": 0,
+            "symbol": "$"
+          },
+          "id": "fldNZSXWPJE6keM3q",
+          "name": "Average invoice amount in last 90 days"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldVAWl5ASS2usx50",
+          "name": "Forecast amount (Monthly, Enabled)"
+        },
+        {
+          "type": "currency",
+          "options": {
+            "precision": 0,
+            "symbol": "$"
+          },
+          "id": "fldY5ioXEouVZq8g7",
+          "name": "Average invoice amount (30 days)"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblUrn1ySrKwqw2ux",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldRXo7HWT2TBOrgT"
+          },
+          "id": "fldlAtToy3xIwhYFT",
+          "name": "Deals 2"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwX6s8pLGgrWtmad",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblHXs4TwqaLX6dwo",
+      "name": "Invoices",
+      "primaryFieldId": "fldSnmp96kBJVyytv",
+      "fields": [
+        {
+          "type": "multilineText",
+          "id": "fldSnmp96kBJVyytv",
+          "name": "Name"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldIX420iCOSMwaSS",
+          "name": "\ud83d\udd16 Copy fields?"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selbHGEGpfwZYjC2W",
+                "name": "Due on receipt",
+                "color": "redLight1"
+              },
+              {
+                "id": "selAMfEp04csWTTHd",
+                "name": "Net 15",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selzksY2hhl7oeQzk",
+                "name": "Net 30",
+                "color": "cyanDark1"
+              }
+            ]
+          },
+          "id": "fldkTJxyYw0REgcEh",
+          "name": "Payment terms"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldZlgRiUy1dDLgyE",
+          "name": "Autonumber"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblTwuu9RbMkGMNjO",
+            "isReversed": false,
+            "prefersSingleRecordLink": true
+          },
+          "id": "flddAZQtF1DatOiAc",
+          "name": "Customer"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldPt3k1ZMULe8vyZ",
+          "name": "\u2139\ufe0f Customer"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldPgsyLYDrMpw7ha",
+          "name": "\u2139\ufe0f Sent date"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldtbq3p5B4YN8qkm",
+          "name": "Invoice date"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldYfu4nhkU7zJGN8",
+          "name": "Manual due date"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldhC2YYNWwKS2QVM",
+          "name": "\u2139\ufe0f Due date"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldLMzxs8NXWamEHk",
+          "name": "Division"
+        },
+        {
+          "type": "multipleAttachments",
+          "options": {
+            "isReversed": false
+          },
+          "id": "fldXrrYVeUprRkfmZ",
+          "name": "Invoice attachment"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "local",
+              "format": "l"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "client"
+          },
+          "id": "fld2VCgS4SPIazFej",
+          "name": "Last generated invoice"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selvVgPeIMylKLKQH",
+                "name": "Generate invoice attachment",
+                "color": "blueBright"
+              },
+              {
+                "id": "selcnccIR4UpKBmKH",
+                "name": "Request send invoice",
+                "color": "greenBright"
+              },
+              {
+                "id": "selwOS0D1V7zpBfIx",
+                "name": "Copy from invoice",
+                "color": "tealBright"
+              },
+              {
+                "id": "selYyaPe197FQBCM1",
+                "name": "Clear saved rates",
+                "color": "redBright"
+              }
+            ]
+          },
+          "id": "fldvm0u73Mk1Uwh3F",
+          "name": "Action"
+        },
+        {
+          "type": "richText",
+          "id": "fldztEgEGO4jXMniK",
+          "name": "Division Invoice from address"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldMHsADZuOuTaXGO",
+          "name": "Invoice line items Table_ID"
+        },
+        {
+          "type": "richText",
+          "id": "fldVkZOwvNWDQCXyv",
+          "name": "Invoice from address"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldB5vHFK7QgbxLAg",
+          "name": "Customer street address"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldLPMQVny8Hb6lLU",
+          "name": "Customer invoice address"
+        },
+        {
+          "type": "currency",
+          "options": {
+            "precision": 2,
+            "symbol": "$"
+          },
+          "id": "fld73C1xwzn8z7BoS",
+          "name": "\u2139\ufe0f Total"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldiiv7bCmwubyEfk",
+          "name": "Invoice number"
+        },
+        {
+          "type": "richText",
+          "id": "fldtSKVHzly9y2iv8",
+          "name": "Notes"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 2
+          },
+          "id": "fldJa5UU6bRhZoVRI",
+          "name": "Total"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldFOwsqipUH7YSUr",
+          "name": "Transactions"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldjf1PTuGfeEQD9j",
+          "name": "Invoice line items"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldpUMi6ZENK4o0XR",
+          "name": "Invoice title"
+        },
+        {
+          "type": "richText",
+          "id": "fldOqvzm0gxoHYgWA",
+          "name": "\u2139\ufe0f Customer invoice address"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldVY1ZithGD8xOrH",
+          "name": "Customer email address"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fld7QsB7LVWBfHTJm",
+          "name": "Sent invoice"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldmvgQvS9Rt2YD31",
+          "name": "Date sent"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selyjHsMZIUjn6H1r",
+                "name": "Missing customer or email address",
+                "color": "redLight1"
+              },
+              {
+                "id": "selEy0Eq0MlKLNMpy",
+                "name": "Missing invoice attachment",
+                "color": "redLight1"
+              },
+              {
+                "id": "sell1HHoUgRSWtqLs",
+                "name": "Missing due date",
+                "color": "redLight1"
+              },
+              {
+                "id": "sel8Uo7xZynuncGrg",
+                "name": "Successfully sent invoice",
+                "color": "greenLight2"
+              },
+              {
+                "id": "sel3sUDGFe4p182EQ",
+                "name": "Creating new Stripe customer and auto-retrying\u2026",
+                "color": "cyanLight2"
+              }
+            ]
+          },
+          "id": "fld59MhEfiHSLGBhc",
+          "name": "Send feedback status"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblTwuu9RbMkGMNjO",
+            "isReversed": false,
+            "prefersSingleRecordLink": false
+          },
+          "id": "fld3Y07eg94EiEg7Q",
+          "name": "Customers"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld1IiY9riB5Ym7H5",
+          "name": "Invoice record ID"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldtbmf8xXITeFX4s",
+          "name": "Autogenerated"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldyfV38sDxrGsjW8",
+          "name": "Division record ID"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldgwV5WO80RSZfpU",
+          "name": "Customer autosends recurring invoices?"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "local",
+              "format": "l"
+            }
+          },
+          "id": "fldBNoXUMritDaKaJ",
+          "name": "Invoice paid"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldWHa7U3WZZpYHX1",
+          "name": "Date invoice paid"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldVtJIoJLgr21Cjv",
+          "name": "Days since sent"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldsA1PZbbgikXmLt",
+          "name": "Days overdue"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selQGRUDfhqcxGUBf",
+                "name": "None",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selmkShRkkHeiW9b8",
+                "name": "Generated",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sel60gYAtik4F8iDI",
+                "name": "Sent",
+                "color": "blueBright"
+              },
+              {
+                "id": "selVcIcqiH4EzNsI5",
+                "name": "Paid",
+                "color": "greenBright"
+              }
+            ]
+          },
+          "id": "fldaQPAxn1VacBlDQ",
+          "name": "Invoice status"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selPn9IdZgGqQPTqQ",
+                "name": "Stripe payment link",
+                "color": "purpleBright"
+              },
+              {
+                "id": "selxVdnInDk9RhpTH",
+                "name": "Bank transfer",
+                "color": "cyanLight1"
+              }
+            ]
+          },
+          "id": "fldlwR2qa6X4yI5nW",
+          "name": "Payment method"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "sel0NcKRNdYpM6UrK",
+                "name": "Send invoice via email",
+                "color": "greenBright"
+              }
+            ]
+          },
+          "id": "fldfvZLtc0RQtXcRP",
+          "name": "Trigger"
+        },
+        {
+          "type": "url",
+          "id": "fldx3cSeUfDKONDZB",
+          "name": "Stripe payment URL"
+        },
+        {
+          "type": "url",
+          "id": "fld0Fjjg0EZaX30sg",
+          "name": "Test invoice button"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldqBu7s0ofupAloL",
+          "name": "Stripe Customer ID (from Customer)"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldyTVHvXRRDREiIH",
+          "name": "Stripe Invoice ID"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "client"
+          },
+          "id": "fldBIivPckL1Ddja7",
+          "name": "Created date"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fld4mwj2I2eocKx01",
+          "name": "# payment term days"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldCbiaicXE828F26",
+          "name": "\u2139\ufe0f Due date (string)"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldNe2UzPtAsx5esC",
+          "name": "\u2139\ufe0f Total (string)"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldiHB2JSvrXoYtbd",
+          "name": "Logo URL"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld7AhtNzjKlMxVgD",
+          "name": "Logo URL (Raw)"
+        },
+        {
+          "type": "currency",
+          "options": {
+            "precision": 2,
+            "symbol": "$"
+          },
+          "id": "fldSYkBraCCqgIHAr",
+          "name": "Total transaction amounts"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldvfDZr4XdXYQpUr",
+          "name": "Mark invoice as paid?"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldhpgR0nphRVpZQ3",
+          "name": "# days until due"
+        },
+        {
+          "type": "singleLineText",
+          "id": "flday3fnFqHeZQ76U",
+          "name": "Customer invoice cc email addresses"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldvjbVX2Sq8xaOYX",
+          "name": "Edit customer URL"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld5iN68sPpaNDl3U",
+          "name": "\ud83d\udea6 Customer email address validation"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldUyMOjRMNbUWuWI",
+          "name": "Customer email address string"
+        },
+        {
+          "type": "url",
+          "id": "fld8zvuDbYilvLWxs",
+          "name": "[Edit customer]"
+        },
+        {
+          "type": "singleCollaborator",
+          "id": "fld44JAGouONX2TsW",
+          "name": "Created by"
+        },
+        {
+          "type": "multilineText",
+          "id": "flduJGqX60YJ0X0he",
+          "name": "Customer record ID"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld4Grxzfz4P5CAqa",
+          "name": "Customer name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldiL65w2E2QknBLn",
+          "name": "Copy from invoice"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldbYb8jgFYQQpEDR",
+          "name": "Copied from invoice"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selXd9xMZ3iU2P8Qh",
+                "name": "Copying\u2026",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selrIeKrT0hNqs5Lv",
+                "name": "Done copying",
+                "color": "greenBright"
+              },
+              {
+                "id": "selggkbBfZtAvk66d",
+                "name": "Missing an invoice to copy from",
+                "color": "redBright"
+              }
+            ]
+          },
+          "id": "fld1SG2deRWPPQv82",
+          "name": "Copy feedback status"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld4A7FvtufspkuUe",
+          "name": "Copy from invoice record ID"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldKJgX9VgXBu1XaR",
+          "name": "# line items"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldTBk2RRfQOCiWtu",
+          "name": "Stripe marked as paid"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "sel1zSBLlxnxBY2jb",
+                "name": "Retainer",
+                "color": "blueLight2"
+              },
+              {
+                "id": "sel2uynUnxr77q1Z5",
+                "name": "Contract",
+                "color": "yellowBright"
+              }
+            ]
+          },
+          "id": "fldkYBk756QUS6HsA",
+          "name": "Service type"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldEOKTWNXQcHwMo8",
+          "name": "Deals"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblUrn1ySrKwqw2ux",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldv1vuDUcFbWzTI3"
+          },
+          "id": "fld5PybvRSv1IrIgq",
+          "name": "Deals 2"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwDjkjcyVimTBQoJ",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblOkcF5ccOXHvJPH",
+      "name": "Staff",
+      "primaryFieldId": "fldjtCqsSV8FPdIPO",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldjtCqsSV8FPdIPO",
+          "name": "Name"
+        },
+        {
+          "type": "email",
+          "id": "fldCCa3V0F4FUf5vl",
+          "name": "Email"
+        },
+        {
+          "type": "multilineText",
+          "id": "flddTkLbciJhCGrU0",
+          "name": "First name"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "sellxvjfX0CNzy2iQ",
+                "name": "CEO",
+                "color": "orangeLight1"
+              },
+              {
+                "id": "sel79b8x0EPOK0cxk",
+                "name": "Creative Director",
+                "color": "cyanLight1"
+              },
+              {
+                "id": "selAN9odyADAX2MiE",
+                "name": "Graphic Designer",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selY9AardsgOtzmGL",
+                "name": "Office Manager",
+                "color": "tealLight2"
+              },
+              {
+                "id": "sell1sFbglAXejIA5",
+                "name": "Plugin Developer",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sel7CacAZZnAmq4Kt",
+                "name": "PM",
+                "color": "greenLight2"
+              },
+              {
+                "id": "sel834zinA1U6e0GF",
+                "name": "PPC Coordinator",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selmPOQXR87QKRks8",
+                "name": "PPC Manager",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selzDmxgkvRXpYkIf",
+                "name": "Project Manager",
+                "color": "blueLight1"
+              },
+              {
+                "id": "selOXxsAt9LDBGMQf",
+                "name": "Senior Developer",
+                "color": "redLight2"
+              },
+              {
+                "id": "selT0lXWFDM20SWkk",
+                "name": "SEO Manager",
+                "color": "pinkLight2"
+              },
+              {
+                "id": "selRYyBiCRJXP8TJH",
+                "name": "SysAdmin",
+                "color": "greenLight1"
+              },
+              {
+                "id": "selkmtqUhqXSlIkPy",
+                "name": "Techinical Manager",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selX7KBv2HAl1W8gJ",
+                "name": "Technical Manager",
+                "color": "blueLight2"
+              },
+              {
+                "id": "sel5fEd43wDc6Lw2R",
+                "name": "Web Director",
+                "color": "yellowLight1"
+              },
+              {
+                "id": "selMM5zHrpb7ZjUPc",
+                "name": "Website Developer",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "sel6YUKrXQIlopz3c",
+                "name": "Community Manager",
+                "color": "yellowDark1"
+              },
+              {
+                "id": "selwxJES7fvL4I0bM",
+                "name": "Data Analyst",
+                "color": "greenBright"
+              },
+              {
+                "id": "selX9TDBl4O2zo6Zr",
+                "name": "Sales Manager",
+                "color": "tealDark1"
+              }
+            ]
+          },
+          "id": "fldmbCGFi1uuGMGim",
+          "name": "Title"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selHSginH214R2uAQ",
+                "name": "PD",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selT6gxnL1ksvlsXe",
+                "name": "PM",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selkSXx6OFGqte0Yt",
+                "name": "GD",
+                "color": "tealLight2"
+              },
+              {
+                "id": "sel7dnjzPkdWLNt1G",
+                "name": "QA",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selBKTmDryvm3BswK",
+                "name": "WP",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "sel169oiceINlwN9m",
+                "name": "FE",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "sels4OWXGF1M8ogra",
+                "name": "Support",
+                "color": "redLight2"
+              },
+              {
+                "id": "selPGZEDDIGT4uVVV",
+                "name": "AWS",
+                "color": "pinkLight2"
+              },
+              {
+                "id": "sel9hTSjjyyiUXmKD",
+                "name": "BE",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selkgFmMsB4qL1oWK",
+                "name": "Release",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selaKpNmmUx2tr3oL",
+                "name": "SEO",
+                "color": "blueLight1"
+              },
+              {
+                "id": "selAdsGA6imBoerMM",
+                "name": "PPC",
+                "color": "cyanLight1"
+              },
+              {
+                "id": "sel1nIDK2nFcFmU08",
+                "name": "TM",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selb3EteLmKfS2414",
+                "name": "ERP",
+                "color": "greenLight1"
+              },
+              {
+                "id": "selyT6m7S2WPZd2pV",
+                "name": "API",
+                "color": "yellowLight1"
+              },
+              {
+                "id": "selRMvIqd46FM9Llo",
+                "name": "Media",
+                "color": "purpleBright"
+              },
+              {
+                "id": "selqNYXtDgmnz7CPc",
+                "name": "Data Entry",
+                "color": "grayDark1"
+              },
+              {
+                "id": "selrCZ4wzHnI1ZY0h",
+                "name": "Sales",
+                "color": "orangeLight1"
+              }
+            ]
+          },
+          "id": "fldfumpt0bgpOhOg2",
+          "name": "Capabilities"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selkybvQEmZwBoFau",
+                "name": "Hourly",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selGTt2btkEFQPs85",
+                "name": "W2 - Salary",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sela4KZI4ERqUdcmE",
+                "name": "Salary",
+                "color": "tealLight2"
+              },
+              {
+                "id": "selYwthey3ZRHcpzA",
+                "name": "Special",
+                "color": "greenLight2"
+              }
+            ]
+          },
+          "id": "fldronJYFrWIZwGur",
+          "name": "Resource"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldXL2ulkZYAzSIPx",
+          "name": "Staff periods"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld9Dq0zJdtzKtI28",
+          "name": "Active status"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldXtnhvzrJUhKrtU",
+          "name": "Is active?"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldTDVxGzf9tEsX2i",
+          "name": "Division allocations"
+        },
+        {
+          "type": "multilineText",
+          "id": "flduKeG8vvLctXerC",
+          "name": "Staff record ID"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldD3hxNGgjoQ48sj",
+          "name": "Earliest cost period start"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fld38ahdLtoaN8rm8",
+          "name": "Latest cost period end"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldLH5T97dlkCcZv7",
+          "name": "Timezone"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldEKpYMaM37Vfaso",
+          "name": "# hours from GMT/UTC"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selOyiMuUK845eD7w",
+                "name": "Africa",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selgda5PLLkM33MN4",
+                "name": "America",
+                "color": "orangeBright"
+              },
+              {
+                "id": "selsoXUrULmBdKipk",
+                "name": "Antarctica",
+                "color": "tealDark1"
+              },
+              {
+                "id": "selfjExVExi1D7oDN",
+                "name": "Asia",
+                "color": "cyanDark1"
+              },
+              {
+                "id": "seluHWHrAe0fInYcW",
+                "name": "Atlantic",
+                "color": "grayDark1"
+              },
+              {
+                "id": "selGXLkhZk4BQWHMX",
+                "name": "Australia",
+                "color": "blueBright"
+              },
+              {
+                "id": "selY15j2PwM2DHwN1",
+                "name": "Europe",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selUSM4S6iY5Sng1B",
+                "name": "Indian and Chagossian",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selO06xiFVww2LbFh",
+                "name": "Pacific",
+                "color": "redDark1"
+              }
+            ]
+          },
+          "id": "fldTrGJ5qdxQGxvTl",
+          "name": "Region"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldewYEGswsFoNhRP",
+          "name": "Local time"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selFORMULADEFAULT",
+                "name": "Monday",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selUcqsKSl2OmRnok",
+                "name": "Tuesday",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selG0c20y0HYQIGDC",
+                "name": "Wednesday",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selKLARmAufgyNdoa",
+                "name": "Thursday",
+                "color": "tealLight2"
+              },
+              {
+                "id": "selDLyHB8B0cifyce",
+                "name": "Friday",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selMCeSTS0yG7IwYk",
+                "name": "Saturday",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "seldhzTptlBPMViAT",
+                "name": "Sunday",
+                "color": "orangeLight2"
+              }
+            ]
+          },
+          "id": "fldlckJzSdjt95Ohw",
+          "name": "Local day"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selFORMULADEFAULT",
+                "name": "Weekend",
+                "color": "tealBright"
+              },
+              {
+                "id": "sel6L1XgV1IbuyjZy",
+                "name": "Weekday",
+                "color": "purpleLight2"
+              }
+            ]
+          },
+          "id": "fldxvGniADPFH5rD1",
+          "name": "Local day type"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld6YFLUTEFFYLyot",
+          "name": "Local YYYY-MM-DD"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld3BAsWYEUUx4xO9",
+          "name": "Record ID (PM)"
+        },
+        {
+          "type": "multipleAttachments",
+          "options": {
+            "isReversed": false
+          },
+          "id": "fldjfuRrtizUoYG79",
+          "name": "Avatar"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldP5VGELWgao5MNV",
+          "name": "[Edit staff]"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblUrn1ySrKwqw2ux",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldAqMSBfgcuEehHv"
+          },
+          "id": "fldycn40UHGLULq9y",
+          "name": "Deals"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblo8FdbhMpQqwWOl",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldcq3f8QlY8CVMEl"
+          },
+          "id": "fldBgZVlPmM3mut5x",
+          "name": "Leads"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldwWtXGKr9Exmhyr",
+          "name": "\ud83d\udd0d Names to match"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld0PT4eGYGQbWvW8",
+          "name": "Leads copy"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblq90fvcEuQoSzLZ",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldbCKO8y0eptlaK2"
+          },
+          "id": "fldHfw93NquTnmfAR",
+          "name": "RingCentral Contacts"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbljkuqDNenMdEUD9",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldNW7kq5da1rYXSW"
+          },
+          "id": "fldLIslGKgJLT4ohJ",
+          "name": "Call logs"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblB3cbi8VYiiFNLJ",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fld3JV73Omw4WdXnX"
+          },
+          "id": "fldeOzpOwW5TUQu4J",
+          "name": "Activities"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwdBXvwAlbLZX3cN",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblUrn1ySrKwqw2ux",
+      "name": "Deals",
+      "primaryFieldId": "fldFX9kNlshXTuQ0y",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldFX9kNlshXTuQ0y",
+          "name": "Deal Name"
+        },
+        {
+          "type": "currency",
+          "options": {
+            "precision": 2,
+            "symbol": "$"
+          },
+          "id": "fldQjaBrcMTzZSYka",
+          "name": "Total Value"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblTwuu9RbMkGMNjO",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldlAtToy3xIwhYFT"
+          },
+          "id": "fldRXo7HWT2TBOrgT",
+          "name": "Customer"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldRXo7HWT2TBOrgT",
+            "fieldIdInLinkedTable": "fldKr8tnDWiQsLBON",
+            "result": {
+              "type": "multilineText"
+            }
+          },
+          "id": "fld4dPh4FBDF5q19J",
+          "name": "Name (from Customers)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldRXo7HWT2TBOrgT",
+            "fieldIdInLinkedTable": "fldSyKssKffsHTiH5",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fld82gzPRRqoUFfEz",
+          "name": "First Name (from Customers)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldRXo7HWT2TBOrgT",
+            "fieldIdInLinkedTable": "fldNAJFzym3bMG9mF",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldW7XMVgS6GcPqbS",
+          "name": "Last Name (from Customers)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldRXo7HWT2TBOrgT",
+            "fieldIdInLinkedTable": "fldM14Ygt8QRV5aks",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldgW5ME8Vfv4Vq4Z",
+          "name": "Company name (from Customers)"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selT1C6yrAZ8Bm4CN",
+                "name": "Prospect",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selyeENI0CfEPoUMd",
+                "name": "Qualified",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sellKX22s6T0MxRQo",
+                "name": "Proposal Sent",
+                "color": "tealLight2"
+              },
+              {
+                "id": "sell7Tu0Fncdw8U6z",
+                "name": "Negotiation",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selx2jtZSBrGyhJra",
+                "name": "Closed Won",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selfWYagfgqPHlnOL",
+                "name": "Closed Lost",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "selboto9P1wIQYRIr",
+                "name": "On Hold",
+                "color": "redLight2"
+              }
+            ]
+          },
+          "id": "fldUfmdFfD7MaPl2q",
+          "name": "Stage"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "local",
+              "format": "l"
+            }
+          },
+          "id": "fld4VM8EqsB2WqSrI",
+          "name": "Expected Close Date"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selwZOmgJbhO5TcAL",
+                "name": "WooCommerce",
+                "color": "blueLight2"
+              },
+              {
+                "id": "sel4YFe2LLcvTzZqP",
+                "name": "WordPress",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selqlB38Nl01S5HXD",
+                "name": "Call Lead",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selPbYxTV56sFpM4q",
+                "name": "LinkedIn",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "sel2E4Zxc5CmxmOPC",
+                "name": "Facebook",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "selNiMSa3hdocu46l",
+                "name": "Google Ads",
+                "color": "redLight2"
+              },
+              {
+                "id": "sel2NBMKSu08G0k5K",
+                "name": "Referral",
+                "color": "tealLight2"
+              },
+              {
+                "id": "selgiLrSxpCe7krRt",
+                "name": "Organic",
+                "color": "pinkLight2"
+              }
+            ]
+          },
+          "id": "fldXbFNDefvascgph",
+          "name": "Deal Source"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldK8i27b545IFeAF",
+          "name": "Notes"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblHXs4TwqaLX6dwo",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fld5PybvRSv1IrIgq"
+          },
+          "id": "fldv1vuDUcFbWzTI3",
+          "name": "Invoices"
+        },
+        {
+          "type": "rollup",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldv1vuDUcFbWzTI3",
+            "fieldIdInLinkedTable": "fldJa5UU6bRhZoVRI",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "number",
+              "options": {
+                "precision": 2
+              }
+            }
+          },
+          "id": "fldXQdVTus0X8z4Yo",
+          "name": "Total (from Invoices)"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblOkcF5ccOXHvJPH",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldycn40UHGLULq9y"
+          },
+          "id": "fldAqMSBfgcuEehHv",
+          "name": "Sales Rep"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldAqMSBfgcuEehHv",
+            "fieldIdInLinkedTable": "fldjtCqsSV8FPdIPO",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fld9CYuzOr0AUckft",
+          "name": "Name (from Sales Rep)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldAqMSBfgcuEehHv",
+            "fieldIdInLinkedTable": "fldCCa3V0F4FUf5vl",
+            "result": {
+              "type": "email"
+            }
+          },
+          "id": "fld1raa1gvL5Ee1C9",
+          "name": "Email (from Sales Rep)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldAqMSBfgcuEehHv",
+            "fieldIdInLinkedTable": "fldmbCGFi1uuGMGim",
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "sellxvjfX0CNzy2iQ",
+                    "name": "CEO",
+                    "color": "orangeLight1"
+                  },
+                  {
+                    "id": "sel79b8x0EPOK0cxk",
+                    "name": "Creative Director",
+                    "color": "cyanLight1"
+                  },
+                  {
+                    "id": "selAN9odyADAX2MiE",
+                    "name": "Graphic Designer",
+                    "color": "yellowLight2"
+                  },
+                  {
+                    "id": "selY9AardsgOtzmGL",
+                    "name": "Office Manager",
+                    "color": "tealLight2"
+                  },
+                  {
+                    "id": "sell1sFbglAXejIA5",
+                    "name": "Plugin Developer",
+                    "color": "cyanLight2"
+                  },
+                  {
+                    "id": "sel7CacAZZnAmq4Kt",
+                    "name": "PM",
+                    "color": "greenLight2"
+                  },
+                  {
+                    "id": "sel834zinA1U6e0GF",
+                    "name": "PPC Coordinator",
+                    "color": "purpleLight2"
+                  },
+                  {
+                    "id": "selmPOQXR87QKRks8",
+                    "name": "PPC Manager",
+                    "color": "grayLight2"
+                  },
+                  {
+                    "id": "selzDmxgkvRXpYkIf",
+                    "name": "Project Manager",
+                    "color": "blueLight1"
+                  },
+                  {
+                    "id": "selOXxsAt9LDBGMQf",
+                    "name": "Senior Developer",
+                    "color": "redLight2"
+                  },
+                  {
+                    "id": "selT0lXWFDM20SWkk",
+                    "name": "SEO Manager",
+                    "color": "pinkLight2"
+                  },
+                  {
+                    "id": "selRYyBiCRJXP8TJH",
+                    "name": "SysAdmin",
+                    "color": "greenLight1"
+                  },
+                  {
+                    "id": "selkmtqUhqXSlIkPy",
+                    "name": "Techinical Manager",
+                    "color": "tealLight1"
+                  },
+                  {
+                    "id": "selX7KBv2HAl1W8gJ",
+                    "name": "Technical Manager",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "sel5fEd43wDc6Lw2R",
+                    "name": "Web Director",
+                    "color": "yellowLight1"
+                  },
+                  {
+                    "id": "selMM5zHrpb7ZjUPc",
+                    "name": "Website Developer",
+                    "color": "orangeLight2"
+                  },
+                  {
+                    "id": "sel6YUKrXQIlopz3c",
+                    "name": "Community Manager",
+                    "color": "yellowDark1"
+                  },
+                  {
+                    "id": "selwxJES7fvL4I0bM",
+                    "name": "Data Analyst",
+                    "color": "greenBright"
+                  },
+                  {
+                    "id": "selX9TDBl4O2zo6Zr",
+                    "name": "Sales Manager",
+                    "color": "tealDark1"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldQzlpCG84udWFs5",
+          "name": "Title (from Sales Rep)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldAqMSBfgcuEehHv",
+            "fieldIdInLinkedTable": "fldronJYFrWIZwGur",
+            "result": {
+              "type": "multipleSelects",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selkybvQEmZwBoFau",
+                    "name": "Hourly",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "selGTt2btkEFQPs85",
+                    "name": "W2 - Salary",
+                    "color": "cyanLight2"
+                  },
+                  {
+                    "id": "sela4KZI4ERqUdcmE",
+                    "name": "Salary",
+                    "color": "tealLight2"
+                  },
+                  {
+                    "id": "selYwthey3ZRHcpzA",
+                    "name": "Special",
+                    "color": "greenLight2"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldfZvZfhfSgc0MEt",
+          "name": "Resource (from Sales Rep)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldUfmdFfD7MaPl2q} = \"Prospect\",\n  \"Early\",\n  IF(\n    {fldUfmdFfD7MaPl2q} = \"On Hold\",\n    \"On hold\",\n    IF(\n      FIND(\"closed\", LOWER({fldUfmdFfD7MaPl2q})),\n      \"Completed\",\n      \"In progress\"\n    )\n  )\n)",
+            "referencedFieldIds": [
+              "fldUfmdFfD7MaPl2q"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Early",
+                    "color": "yellowLight2"
+                  },
+                  {
+                    "id": "selQG1brJSkzbpxNs",
+                    "name": "In progress",
+                    "color": "cyanBright"
+                  },
+                  {
+                    "id": "seljeAxTosJYu8K58",
+                    "name": "On hold",
+                    "color": "grayLight2"
+                  },
+                  {
+                    "id": "selxJrRtwZxcCFNnr",
+                    "name": "Completed",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldPS9ApvPwqRfG0b",
+          "name": "Pipeline lifecycle"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  FIND(\"closed\", LOWER({fldUfmdFfD7MaPl2q})),\n  IF(\n    FIND(\"won\", LOWER({fldUfmdFfD7MaPl2q})),\n    \"Won\",\n    \"Lost\"\n  )\n)",
+            "referencedFieldIds": [
+              "fldUfmdFfD7MaPl2q"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "seljeAxTosJYu8K58",
+                    "name": "Lost",
+                    "color": "redDark1"
+                  },
+                  {
+                    "id": "selxJrRtwZxcCFNnr",
+                    "name": "Won",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldKhnLN3S2KnmKH8",
+          "name": "Pipeline outcome"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldPS9ApvPwqRfG0b} = \"Completed\",\n  IF(\n    {fldKhnLN3S2KnmKH8} = \"Won\",\n    1,\n    IF(\n      {fldKhnLN3S2KnmKH8} = \"Lost\",\n      0\n    )\n  )\n)",
+            "referencedFieldIds": [
+              "fldPS9ApvPwqRfG0b",
+              "fldKhnLN3S2KnmKH8"
+            ],
+            "result": {
+              "type": "percent",
+              "options": {
+                "precision": 0
+              }
+            }
+          },
+          "id": "fldqCdT0d0EeKPd1G",
+          "name": "\ud83e\uddee Win Rate"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "DATETIME_DIFF(TODAY(), {fldkQOA5WgBhsmiFm}, 'days')",
+            "referencedFieldIds": [
+              "fldkQOA5WgBhsmiFm"
+            ],
+            "result": {
+              "type": "number",
+              "options": {
+                "precision": 0
+              }
+            }
+          },
+          "id": "fldv8NXFtiNrvzupq",
+          "name": "Days in Stage"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  IS_AFTER(\n    {fldg7zNYpC2YnoY6g},\n    DATETIME_PARSE(\"2025-11-12\", \"YYYY-MM-DD\")\n  ),\n  {fldg7zNYpC2YnoY6g},\n  {fldvoz2rUoJ7LgS1n}\n)",
+            "referencedFieldIds": [
+              "fldg7zNYpC2YnoY6g",
+              "fldvoz2rUoJ7LgS1n"
+            ],
+            "result": {
+              "type": "date",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                }
+              }
+            }
+          },
+          "id": "fldkQOA5WgBhsmiFm",
+          "name": "Last modified deal stage"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldgE0L0733RAysY0",
+          "name": "Migrated Days in Stage"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldgE0L0733RAysY0},\n  DATEADD(TODAY(), ({fldgE0L0733RAysY0} * -1), 'days')\n)",
+            "referencedFieldIds": [
+              "fldgE0L0733RAysY0"
+            ],
+            "result": {
+              "type": "date",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                }
+              }
+            }
+          },
+          "id": "fldvoz2rUoJ7LgS1n",
+          "name": "Migrated date in stage"
+        },
+        {
+          "type": "lastModifiedTime",
+          "options": {
+            "isValid": true,
+            "referencedFieldIds": [],
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "local",
+                  "format": "l"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "id": "fldN6ic6TBbbWqnb7",
+          "name": "Last Modified Time"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl53XRllEMpAOuxq",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldKu5AoQG6vK18xs"
+          },
+          "id": "fldkRth65cOOwC2iA",
+          "name": "Deal History"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldkRth65cOOwC2iA",
+            "fieldIdInLinkedTable": "fldKhnD4vY3lQUG1E",
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selydbI7aYJtdvcy6",
+                    "name": "Closed Won",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "seld8ZM7Pv15ImOIB",
+                    "name": "Prospect",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "selPYsbQLdmLqx1bd",
+                    "name": "Qualified",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "selPI7Cy5y82t1FNc",
+                    "name": "On Hold",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "selaBVqTnDL4e7pDe",
+                    "name": "Closed Lost",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "sel8hsBljf7tRwv0A",
+                    "name": "Proposal Sent",
+                    "color": "blueLight2"
+                  },
+                  {
+                    "id": "selZSHdmEtazphmS5",
+                    "name": "Negotiation",
+                    "color": "blueLight2"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldvIy5TRKzcvC4NY",
+          "name": "Most recent history stage"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldkRth65cOOwC2iA",
+            "fieldIdInLinkedTable": "fldkwLVaUbyRppTkp",
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "id": "fldg7zNYpC2YnoY6g",
+          "name": "Most recent history change date",
+          "description": "Does not include pre-migration formula (flawed)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldvIy5TRKzcvC4NY} & \"\" != {fldUfmdFfD7MaPl2q} & \"\",\n  \"Yes\"\n)",
+            "referencedFieldIds": [
+              "fldvIy5TRKzcvC4NY",
+              "fldUfmdFfD7MaPl2q"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Yes",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldKcF8Kg0cRzlP1K",
+          "name": "\ud83d\udd16 Save deal stage history"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblo8FdbhMpQqwWOl",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldWskOfjMagavkAm"
+          },
+          "id": "fldxUGdSoMkULbzEc",
+          "name": "Contact"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblB3cbi8VYiiFNLJ",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldWdD4FFnHeYz9j4"
+          },
+          "id": "fldTJ8yBpZx7EjhU2",
+          "name": "Activities"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwIQZp87Fh6AUcqI",
+          "name": "Grid view",
+          "type": "grid"
+        },
+        {
+          "id": "viwEl3n6vSeJ4b2Jl",
+          "name": "\ud83d\udd16 Save deal stage history",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tbl53XRllEMpAOuxq",
+      "name": "Deal History",
+      "primaryFieldId": "fld7aPcNcpDOBScdV",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fld7aPcNcpDOBScdV",
+          "name": "Name"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selydbI7aYJtdvcy6",
+                "name": "Closed Won",
+                "color": "blueLight2"
+              },
+              {
+                "id": "seld8ZM7Pv15ImOIB",
+                "name": "Prospect",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selPYsbQLdmLqx1bd",
+                "name": "Qualified",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selPI7Cy5y82t1FNc",
+                "name": "On Hold",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selaBVqTnDL4e7pDe",
+                "name": "Closed Lost",
+                "color": "blueLight2"
+              },
+              {
+                "id": "sel8hsBljf7tRwv0A",
+                "name": "Proposal Sent",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selZSHdmEtazphmS5",
+                "name": "Negotiation",
+                "color": "blueLight2"
+              }
+            ]
+          },
+          "id": "fldKhnD4vY3lQUG1E",
+          "name": "Stage"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblUrn1ySrKwqw2ux",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldkRth65cOOwC2iA"
+          },
+          "id": "fldKu5AoQG6vK18xs",
+          "name": "Deal"
+        },
+        {
+          "type": "createdTime",
+          "options": {
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "id": "fldkwLVaUbyRppTkp",
+          "name": "Created Time"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwqVLL3xUaqboNNm",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblo8FdbhMpQqwWOl",
+      "name": "Contacts",
+      "primaryFieldId": "fldFSCj36FwOYVvCn",
+      "fields": [
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "{fldB1uS0Hd4NDzYoi} & \" \" & {fldHnR9WUTUsugjTG}",
+            "referencedFieldIds": [
+              "fldB1uS0Hd4NDzYoi",
+              "fldHnR9WUTUsugjTG"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldFSCj36FwOYVvCn",
+          "name": "Full  name"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selL46oyyqpdS1JoW",
+                "name": "Lead",
+                "color": "pinkLight2"
+              },
+              {
+                "id": "seluw2pMHbUlsItRl",
+                "name": "Prospect",
+                "color": "greenLight1"
+              },
+              {
+                "id": "selUesngemZnl0nti",
+                "name": "Customer",
+                "color": "blueBright"
+              }
+            ]
+          },
+          "id": "fldKX2HKCU7FHKQOe",
+          "name": "Stage"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldbKGVYzpWLUglXt",
+          "name": "Company/org name"
+        },
+        {
+          "type": "url",
+          "id": "fldRQB5j8R9h3F4ce",
+          "name": "Source Link"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldB1uS0Hd4NDzYoi",
+          "name": "First name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldHnR9WUTUsugjTG",
+          "name": "Last name"
+        },
+        {
+          "type": "email",
+          "id": "fldRAshiP1H7DTnTj",
+          "name": "Email address"
+        },
+        {
+          "type": "singleLineText",
+          "id": "flda4ks94brOIrQKP",
+          "name": "Job title"
+        },
+        {
+          "type": "url",
+          "id": "fldcsFZFcJOHAUdQ1",
+          "name": "LinkedIn"
+        },
+        {
+          "type": "phoneNumber",
+          "id": "fld5PDwJsAc1jA5fF",
+          "name": "Personal phone number"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldoswGMVW7OMUHhm",
+          "name": "NOTE"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "self5BAxJvzA1adpk",
+                "name": "Rohan Hassan",
+                "color": "blueLight2"
+              },
+              {
+                "id": "seludRy9HZtRMsrkU",
+                "name": "Rahim Hossain",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selTImfrSWRe3IQlG",
+                "name": "Abdullah All Mamun",
+                "color": "tealLight2"
+              }
+            ]
+          },
+          "id": "fldjsTKrScodMBoph",
+          "name": "Review by"
+        },
+        {
+          "type": "url",
+          "id": "fldv1VNIv1Is8BhA8",
+          "name": "gtm-profile-link href 3"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 1
+          },
+          "id": "fldPWCUu1IaC5sf0S",
+          "name": "review-score"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldf0tnGBkfMwVgm8",
+          "name": "reviews"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fld5nFHtWp24xH8CY",
+          "name": "License"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 1
+          },
+          "id": "fld3WXcMrF5MSdGmD",
+          "name": "avvo-rating 2"
+        },
+        {
+          "type": "url",
+          "id": "fld1QkZQ2gs9peSGj",
+          "name": "save-lawyer-link href"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldvoafssiUvPZyoU",
+          "name": "Call notes"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selxgaFmDpZKB02N9",
+                "name": "GK ",
+                "color": "blueLight2"
+              },
+              {
+                "id": "seltrCS81NPhAnSrE",
+                "name": "VM",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selOlkasDXzdsnwrA",
+                "name": "Not Interested",
+                "color": "tealLight2"
+              },
+              {
+                "id": "selOJDVSzeWdOJ451",
+                "name": "Wrong number",
+                "color": "greenLight2"
+              },
+              {
+                "id": "seldIUCtx6Ok2GJ0x",
+                "name": "No answer",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selOKcQv09cLHRFIF",
+                "name": "Hung Up",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "sellIeVTy9hd6EjvV",
+                "name": "Callback",
+                "color": "redLight2"
+              },
+              {
+                "id": "selFLpi8I4pHOu3lp",
+                "name": "No tone",
+                "color": "pinkLight2"
+              }
+            ]
+          },
+          "id": "fldBvOjWM1sq4g2Wg",
+          "name": "Call Result"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblOkcF5ccOXHvJPH",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldBgZVlPmM3mut5x"
+          },
+          "id": "fldcq3f8QlY8CVMEl",
+          "name": "Assigned to"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selbcHdw4NisqwEuZ",
+                "name": "Lawyers in Palm Beach",
+                "color": "blueBright"
+              },
+              {
+                "id": "sel3VlccovYYIdpYf",
+                "name": "HOS for First 2000+",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selWV9LFb6TFUSYdk",
+                "name": "HOS for 2nd 3000+",
+                "color": "orangeLight1"
+              },
+              {
+                "id": "selN3drl9HdYoMVBk",
+                "name": "HOS for Last 2000+",
+                "color": "pinkLight2"
+              },
+              {
+                "id": "sel5DOLUWEFaWdF5G",
+                "name": "HOS",
+                "color": "cyanLight2"
+              }
+            ]
+          },
+          "id": "fldI6DVH7RVC8yApY",
+          "name": "Contact sheet sources"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblUrn1ySrKwqw2ux",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldxUGdSoMkULbzEc"
+          },
+          "id": "fldWskOfjMagavkAm",
+          "name": "Deals"
+        },
+        {
+          "type": "url",
+          "id": "fldi71pc2Sp5oWV4z",
+          "name": "Website URL"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldB1vJd6pI05seza",
+          "name": "Location"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld3CVfUWJfPs3vTo",
+          "name": "Origin"
+        },
+        {
+          "type": "lastModifiedTime",
+          "options": {
+            "isValid": true,
+            "referencedFieldIds": [],
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "local",
+                  "format": "l"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "id": "fldtEpmu5ZeFIfJuD",
+          "name": "Last modified time"
+        },
+        {
+          "type": "lastModifiedBy",
+          "id": "fldcZsKk6Xd9Nordl",
+          "name": "Last modified by"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldzPYotBzshZMeD4",
+          "name": "Contacts"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblB3cbi8VYiiFNLJ",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldsGab76aotPPqEb"
+          },
+          "id": "fldIUvU9t7TlPBslh",
+          "name": "Activities"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblq90fvcEuQoSzLZ",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fld16Utg9reVMIO5D"
+          },
+          "id": "fldMhhcbG6Aiejdcj",
+          "name": "RingCentral Contacts"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwzCq8jSsE8cvuwM",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tbljkuqDNenMdEUD9",
+      "name": "Call logs",
+      "primaryFieldId": "fldHjn7ksICReOQCW",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldHjn7ksICReOQCW",
+          "name": "ID"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblOkcF5ccOXHvJPH",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldLIslGKgJLT4ohJ"
+          },
+          "id": "fldNW7kq5da1rYXSW",
+          "name": "Staff (Staff name)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldNW7kq5da1rYXSW",
+            "fieldIdInLinkedTable": "fldCCa3V0F4FUf5vl",
+            "result": {
+              "type": "email"
+            }
+          },
+          "id": "fldKBCB5sQocXJcCc",
+          "name": "Email (Staff)"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "friendly",
+              "format": "LL"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "client"
+          },
+          "id": "fld51fQsMF0KeIdec",
+          "name": "Start time"
+        },
+        {
+          "type": "singleLineText",
+          "id": "flduKSmapa2OS7pyJ",
+          "name": "Session ID"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 1
+          },
+          "id": "fldsg2b6vSlmTVgz5",
+          "name": "Duration"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 1
+          },
+          "id": "fldKPgibLFUXoFUFk",
+          "name": "Duration MS"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldpT3imdckEObshU",
+          "name": "Type"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldaM6UPx7gGOraJw",
+          "name": "Internal Type"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldbsYpeGuT4nozXz",
+          "name": "Direction"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldWdtRuyckVseFoE",
+          "name": "Action"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldfIRjRjt9XvHLWR",
+          "name": "Result"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldo5GUy3fVV2Mn8d",
+          "name": "Reason"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldXHneQAmj1gHoJ1",
+          "name": "Reason description"
+        },
+        {
+          "type": "phoneNumber",
+          "id": "fldEQ9zes0vgsOqSH",
+          "name": "To phone number"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblq90fvcEuQoSzLZ",
+            "isReversed": false,
+            "prefersSingleRecordLink": true
+          },
+          "id": "fld1klh9qxfzkiEOI",
+          "name": "RingCentral Contact"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fld1klh9qxfzkiEOI",
+            "fieldIdInLinkedTable": "fld16Utg9reVMIO5D",
+            "result": {
+              "type": "multipleRecordLinks",
+              "options": {
+                "isReversed": false,
+                "prefersSingleRecordLink": false
+              }
+            }
+          },
+          "id": "fld1Cm8EzjiQ6AsJQ",
+          "name": "Contact (RingCentral Contact)"
+        },
+        {
+          "type": "phoneNumber",
+          "id": "fldH0Mk3izM3jG1Ii",
+          "name": "From phone number"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldbg8QhO6CIjTnHu",
+          "name": "From name"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "iso",
+              "format": "YYYY-MM-DD"
+            }
+          },
+          "id": "fldSdHahmfe9PztUK",
+          "name": "Created date at origin"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldVpizTOYMLMwvOn",
+          "name": "To name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldrXRSYGcgsN6Fzz",
+          "name": "To location"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "friendly",
+              "format": "LL"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "client"
+          },
+          "id": "fld2ueNowRt7csptQ",
+          "name": "Last modified"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldsuMqpSvlnlfFlL",
+          "name": "No matching staff"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblB3cbi8VYiiFNLJ",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldfLrX8G0jyN4gsi"
+          },
+          "id": "fldi6TujS7Eqn0J0a",
+          "name": "Activity"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 1
+          },
+          "id": "fldO0Evg5cH1Vl5Pu",
+          "name": "Duration (minutes)"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 1
+          },
+          "id": "fldrwCJG7PDTSqBBc",
+          "name": "Duration (hours)"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwUioWohx5UxWWRs",
+          "name": "Grid view",
+          "type": "grid"
+        },
+        {
+          "id": "viwFWk8Daw1qlO4Yj",
+          "name": "\ud83d\udd16 Create an Activity",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblB3cbi8VYiiFNLJ",
+      "name": "Activities",
+      "primaryFieldId": "fldg4hwVAnrEwjbpr",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldg4hwVAnrEwjbpr",
+          "name": "Name"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblUrn1ySrKwqw2ux",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldTJ8yBpZx7EjhU2"
+          },
+          "id": "fldWdD4FFnHeYz9j4",
+          "name": "Deal"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblo8FdbhMpQqwWOl",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldIUvU9t7TlPBslh"
+          },
+          "id": "fldsGab76aotPPqEb",
+          "name": "Contact"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldYW1YDsymv923oC} = \"Synced call log\",\n  {fldZgE8e0pAjRRxa8},\n  {fldsGab76aotPPqEb}\n)",
+            "referencedFieldIds": [
+              "fldYW1YDsymv923oC",
+              "fldZgE8e0pAjRRxa8",
+              "fldsGab76aotPPqEb"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldRQU4eew8jRHpxT",
+          "name": "= Contact"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldKjtSAgfF5grcCV",
+          "name": "Toggle copy fields"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldsGab76aotPPqEb} != {fldRQU4eew8jRHpxT},\n  \"Contact, \"\n)",
+            "referencedFieldIds": [
+              "fldsGab76aotPPqEb",
+              "fldRQU4eew8jRHpxT"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldUbl6kMiJiTv3Ld",
+          "name": "\u2699\ufe0f Fields to copy"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fldKjtSAgfF5grcCV} = 0,\n    {fldUbl6kMiJiTv3Ld} != \"\"\n  ),\n  \"Yes\"\n)",
+            "referencedFieldIds": [
+              "fldKjtSAgfF5grcCV",
+              "fldUbl6kMiJiTv3Ld"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Yes",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldEtaccAfIxIWoeN",
+          "name": "\ud83d\udd16 Copy fields"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldePc8cT8EzPIkUD",
+          "name": "Date"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selhuxwaRzT25H7nx",
+                "name": "To do",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sellWgbJ4QNQ91NRE",
+                "name": "Done",
+                "color": "greenBright"
+              },
+              {
+                "id": "selOMkJitHnaKU0b5",
+                "name": "Cancelled / Rescheduled",
+                "color": "yellowLight1"
+              }
+            ]
+          },
+          "id": "fldxPRFMxcuUMKJMM",
+          "name": "Status"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selq1kfpMBahdg4ci",
+                "name": "Phone",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selINrKM64uISOscG",
+                "name": "Meeting",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selyX2TQ49PiZQ4l3",
+                "name": "Email",
+                "color": "grayLight2"
+              }
+            ]
+          },
+          "id": "fld5oua1QdBUcHdxZ",
+          "name": "Type"
+        },
+        {
+          "type": "richText",
+          "id": "fldOxfwxXx4SOP5WG",
+          "name": "Notes"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblOkcF5ccOXHvJPH",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldeOzpOwW5TUQu4J"
+          },
+          "id": "fld3JV73Omw4WdXnX",
+          "name": "Assigned to"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblq90fvcEuQoSzLZ",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldxgYybKmxnoL1YE"
+          },
+          "id": "fldHgWDHIh4W8JBxz",
+          "name": "RingCentral Contact"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldHgWDHIh4W8JBxz",
+            "fieldIdInLinkedTable": "fld16Utg9reVMIO5D",
+            "result": {
+              "type": "multipleRecordLinks",
+              "options": {
+                "isReversed": false,
+                "prefersSingleRecordLink": false
+              }
+            }
+          },
+          "id": "fldZgE8e0pAjRRxa8",
+          "name": "Contact (RingCentral Contact)"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbljkuqDNenMdEUD9",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldi6TujS7Eqn0J0a"
+          },
+          "id": "fldfLrX8G0jyN4gsi",
+          "name": "Call logs"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldfLrX8G0jyN4gsi},\n  \"Synced call log\",\n  \"Manual\"\n)",
+            "referencedFieldIds": [
+              "fldfLrX8G0jyN4gsi"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Synced call log",
+                    "color": "grayLight2"
+                  },
+                  {
+                    "id": "selAS0ZxYgQ8weuot",
+                    "name": "Manual",
+                    "color": "blueLight2"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldYW1YDsymv923oC",
+          "name": "Data type"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fld3JV73Omw4WdXnX",
+            "fieldIdInLinkedTable": "fldCCa3V0F4FUf5vl",
+            "result": {
+              "type": "email"
+            }
+          },
+          "id": "fldDa1nS6HGEDwt0W",
+          "name": "Email (Assigned to)"
+        },
+        {
+          "type": "createdBy",
+          "id": "fld16tpdLPWxLNDAo",
+          "name": "Created By"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldfLrX8G0jyN4gsi",
+            "fieldIdInLinkedTable": "fldNW7kq5da1rYXSW",
+            "result": {
+              "type": "multipleRecordLinks",
+              "options": {
+                "isReversed": false,
+                "prefersSingleRecordLink": false
+              }
+            }
+          },
+          "id": "fldsMnFosYwSxTcvd",
+          "name": "Staff (Staff name) (from Call logs)"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwVmW4WrxImlvzdZ",
+          "name": "\ud83d\udd16 Copy fields",
+          "type": "grid"
+        },
+        {
+          "id": "viwKhhLQGH3Lq8RJe",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblq90fvcEuQoSzLZ",
+      "name": "RingCentral Contacts",
+      "primaryFieldId": "fld5qYgjhoew5msMZ",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fld5qYgjhoew5msMZ",
+          "name": "Name"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblo8FdbhMpQqwWOl",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldMhhcbG6Aiejdcj"
+          },
+          "id": "fld16Utg9reVMIO5D",
+          "name": "Contact"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n FIND(\",\", {fld16Utg9reVMIO5D} & \"\"),\n TRIM(\n  REGEX_EXTRACT(\n   {fld16Utg9reVMIO5D} & \"\",\n   \",([^,]+)$\"\n  )\n ),\n {fld16Utg9reVMIO5D}\n)",
+            "referencedFieldIds": [
+              "fld16Utg9reVMIO5D"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldOHX5gk6Aol7dsf",
+          "name": "= Contact"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldY1ASLPleZ7HdIZ",
+          "name": "Toggle copy fields"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fld16Utg9reVMIO5D} != {fldOHX5gk6Aol7dsf},\n  \"Contact, \"\n)",
+            "referencedFieldIds": [
+              "fld16Utg9reVMIO5D",
+              "fldOHX5gk6Aol7dsf"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldqrv4gqXAEDkRaB",
+          "name": "\u2699\ufe0f Fields to copy"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(AND({fldY1ASLPleZ7HdIZ} = 0,{fldqrv4gqXAEDkRaB}),\"Yes\")",
+            "referencedFieldIds": [
+              "fldY1ASLPleZ7HdIZ",
+              "fldqrv4gqXAEDkRaB"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Yes",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldh4mTOwGU6OJIAY",
+          "name": "\ud83d\udd16 Copy fields"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbljkuqDNenMdEUD9",
+            "isReversed": false,
+            "prefersSingleRecordLink": false
+          },
+          "id": "fldJOuNliM0BWYtm4",
+          "name": "Call logs"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldJOuNliM0BWYtm4",
+            "fieldIdInLinkedTable": "fld51fQsMF0KeIdec",
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "id": "fldi3WbdfFrCHzxXD",
+          "name": "Latest call start"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblOkcF5ccOXHvJPH",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldHfw93NquTnmfAR"
+          },
+          "id": "fldbCKO8y0eptlaK2",
+          "name": "Contacted by Staff (List)"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblB3cbi8VYiiFNLJ",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldHgWDHIh4W8JBxz"
+          },
+          "id": "fldxgYybKmxnoL1YE",
+          "name": "Activities"
+        },
+        {
+          "type": "count",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldJOuNliM0BWYtm4"
+          },
+          "id": "fldGxJXfGoxA8QsLK",
+          "name": "No. of calls"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwmE46Wx6LcHnab3",
+          "name": "Grid view",
+          "type": "grid"
+        },
+        {
+          "id": "viwb7ixQLEpebNaz6",
+          "name": "\ud83d\udd16 Copy fields",
+          "type": "grid"
+        }
+      ]
+    }
+  ]
+}

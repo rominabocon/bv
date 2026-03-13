@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@layer base {
+	:root {
+		--bv-blue-left: #4972ff;
+		--bv-blue-right: #3e81ff;
+		--bv-cyan: #33ccff;
+		--bv-cyan-secondary: #1ab3ff;
+		--bv-blue-deep: #0063af;
+		--bv-white: #fefeff;
+	}
+
+	body {
+		font-family: 'Inter', system-ui, sans-serif;
+		background-color: #f5f7ff;
+		color: #0f172a;
+	}
+}
+
+@layer components {
+	.bv-gradient {
+		background: linear-gradient(140deg, var(--bv-blue-left), var(--bv-blue-right));
+	}
+
+	.bv-sail {
+		background: linear-gradient(160deg, var(--bv-cyan), var(--bv-cyan-secondary));
+	}
+
+	.bv-sail-shadow {
+		color: var(--bv-blue-deep);
+	}
+}

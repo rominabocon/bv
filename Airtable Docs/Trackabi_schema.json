@@ -1,0 +1,1649 @@
+{
+  "tables": [
+    {
+      "id": "tbl2BasPXKGTw3LYm",
+      "name": "Trackabi projects",
+      "primaryFieldId": "fldNLRyF9XrUK8jOM",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldNLRyF9XrUK8jOM",
+          "name": "ID"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldtieQ93WdAA9SiH} != {fldR3U8tNK6B9o1v2},\n  \"Client, \"\n) &\nIF(\n  {fld9n3OEMvvs5SHRo} != {fldbF3Ygaivaau2Hp},\n  \"Assigned members, \"\n)",
+            "referencedFieldIds": [
+              "fldtieQ93WdAA9SiH",
+              "fldR3U8tNK6B9o1v2",
+              "fld9n3OEMvvs5SHRo",
+              "fldbF3Ygaivaau2Hp"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldkQl39pdVdAi8oA",
+          "name": "\u2699\ufe0f Fields to copy"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldtieQ93WdAA9SiH",
+          "name": "Client ID"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl1kUW6gYkktk7IH",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldZ5DRMgzUA7zNzk"
+          },
+          "id": "fldR3U8tNK6B9o1v2",
+          "name": "Trackabi client"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld9n3OEMvvs5SHRo",
+          "name": "Assigned members IDs"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl0nL1EcMdbjo1T9",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "flduiZoPduLelyFGZ"
+          },
+          "id": "fldbF3Ygaivaau2Hp",
+          "name": "Assigned members"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldUVMYguZ4U6bCn0",
+          "name": "Name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldIaPYLHPbJwCfvE",
+          "name": "Description"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldNj2TbDPEFgphl2",
+          "name": "Start date"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldXYGQvN2CUH3Izs",
+          "name": "End date"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 2
+          },
+          "id": "fldUyor6uDP1CxUVP",
+          "name": "Hourly rate"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblkXD5kNIBQgNPeq",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "flduaZcY9KHSOCZQ7"
+          },
+          "id": "fldV4GkGXlyFTRJVH",
+          "name": "Trackabi timetracking"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 2
+          },
+          "id": "fldAbxHtFQMmdWSjE",
+          "name": "Cost hourly rate"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldEG5AP75MnB7I3I",
+          "name": "Currency"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldOYRNLssCCrjhmh",
+          "name": "Estimate units"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldKTfdRGWI6nrEg3",
+          "name": "Not billable"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldNWRurg97BJZKA1",
+          "name": "Team ID"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldl8o6p8d05RaAgN",
+          "name": "Team name"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldXV93dlKneComup",
+          "name": "Toggle copy filelds"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fldXV93dlKneComup} = 0,\n    {fldkQl39pdVdAi8oA} != \"\"\n  ),\n  \"Yes\"\n)",
+            "referencedFieldIds": [
+              "fldXV93dlKneComup",
+              "fldkQl39pdVdAi8oA"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Yes",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldup9IT9a0BFL9Cn",
+          "name": "\ud83d\udd16 Copy fields"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "RECORD_ID()",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldHQS6Y6Rzr6WLWq",
+          "name": "Record ID"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldSUcARAPdVXq4Ve",
+          "name": "Record ID (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "\"No group\"",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldj88OPhSCFFsd8H",
+          "name": "\u2b07\ufe0f Group name"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwtba6KD3KpaG2bW",
+          "name": "\ud83d\udd16 Copy fields",
+          "type": "grid"
+        },
+        {
+          "id": "viw6ClH71E41ccrjK",
+          "name": "\u27a1\ufe0f Sync to Master projects",
+          "type": "grid"
+        },
+        {
+          "id": "viw3GW1VDyDz3I1h1",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tbl0nL1EcMdbjo1T9",
+      "name": "Trackabi users",
+      "primaryFieldId": "fldmciUuz1cebpGEX",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldmciUuz1cebpGEX",
+          "name": "ID"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblPvpgLHB5mTm8Yk",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldsC31Gl3TXtMXC9"
+          },
+          "id": "fldkM8hhJdzS0moPj",
+          "name": "Staff"
+        },
+        {
+          "type": "rollup",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldkM8hhJdzS0moPj",
+            "fieldIdInLinkedTable": "fldOAmry6pHh6LkCx",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldee0XOc7H5KiRwH",
+          "name": "Staff record ID (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldz9bzvpIOMK3LFJ},\n  {fldz9bzvpIOMK3LFJ},\n  IF(\n    {fld4kj8LOwgUEnrCx},\n    \" \" & {fld4kj8LOwgUEnrCx}\n  )\n)",
+            "referencedFieldIds": [
+              "fldz9bzvpIOMK3LFJ",
+              "fld4kj8LOwgUEnrCx"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldjG3mwUtrAV8uOP",
+          "name": "Full name"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tblkXD5kNIBQgNPeq",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldyLh35xWk3KKl9k"
+          },
+          "id": "fldgylpOsDdrAGtJl",
+          "name": "Trackabi timetracking"
+        },
+        {
+          "type": "count",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldgylpOsDdrAGtJl"
+          },
+          "id": "fldkm71lNgnpcQcFt",
+          "name": "Number of timelogs"
+        },
+        {
+          "type": "rollup",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldgylpOsDdrAGtJl",
+            "fieldIdInLinkedTable": "fldYsNkH3Ixoopb7q",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldmOIkEr5TksmH8J",
+          "name": "Timetracking JSON"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldgylpOsDdrAGtJl",
+            "fieldIdInLinkedTable": "fld9Bm3dUjxRMVg5G",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldv7EfmDoEN44fd2",
+          "name": "Timetracking IDs"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldz9bzvpIOMK3LFJ",
+          "name": "First name"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld4kj8LOwgUEnrCx",
+          "name": "Last name"
+        },
+        {
+          "type": "email",
+          "id": "fldGxMWovTMxneJZT",
+          "name": "Email"
+        },
+        {
+          "type": "multipleAttachments",
+          "options": {
+            "isReversed": false
+          },
+          "id": "fld5OuWOiofGqnXi9",
+          "name": "Avatar"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "local",
+              "format": "l"
+            }
+          },
+          "id": "fldUAaKF8s7NGQNpH",
+          "name": "Birthdate"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldLvEgcxv9iHXGSH",
+          "name": "Notes"
+        },
+        {
+          "type": "phoneNumber",
+          "id": "fldhvT4ywYGec6Yqv",
+          "name": "Phone"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "fldbN0h5wnLXXRENQ",
+          "name": "Matched to staff"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl2BasPXKGTw3LYm",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldbF3Ygaivaau2Hp"
+          },
+          "id": "flduiZoPduLelyFGZ",
+          "name": "Assigned to Trackabi projects"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "friendly",
+              "format": "LL"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "client"
+          },
+          "id": "fldwLLVA3P9yBvSYn",
+          "name": "Last synced timelogs"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldgylpOsDdrAGtJl",
+            "fieldIdInLinkedTable": "fldcasljQDrGhdyDx",
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "utc"
+              }
+            }
+          },
+          "id": "fldeXfNeaIEBppjKU",
+          "name": "Most recent timelog"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwPpxmfBLjXuBw9j",
+          "name": "Grid view",
+          "type": "grid"
+        },
+        {
+          "id": "viwibrFnL8enf3tnA",
+          "name": "\ud83d\udd16 Match to Staff",
+          "type": "grid"
+        },
+        {
+          "id": "viw2K7vS0w3sKK7Z5",
+          "name": "\ud83d\udd34 No matching Staff",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tbl1kUW6gYkktk7IH",
+      "name": "Trackabi clients",
+      "primaryFieldId": "fld7HRY5l2cy2opqy",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fld7HRY5l2cy2opqy",
+          "name": "ID"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldtAXvfUyaohTbYX",
+          "name": "Name"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl2BasPXKGTw3LYm",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldR3U8tNK6B9o1v2"
+          },
+          "id": "fldZ5DRMgzUA7zNzk",
+          "name": "Projects"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldZ5DRMgzUA7zNzk",
+            "fieldIdInLinkedTable": "fldUVMYguZ4U6bCn0",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldgdNScVES6xW6qd",
+          "name": "Project names"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldWtLLWR9ZL1moj9",
+          "name": "Notes"
+        },
+        {
+          "type": "multipleAttachments",
+          "options": {
+            "isReversed": false
+          },
+          "id": "fldaWG7yMTVBz7hgr",
+          "name": "Logo"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwQBrJueHx1xHSMF",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblkXD5kNIBQgNPeq",
+      "name": "Trackabi timetracking",
+      "primaryFieldId": "fld9Bm3dUjxRMVg5G",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fld9Bm3dUjxRMVg5G",
+          "name": "ID"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldyLh35xWk3KKl9k} != {fldAU1pwH1zIAxNE4},\n  \"User, \"\n) &\nIF(\n  {flduaZcY9KHSOCZQ7} != {fldWlMtKooCvjOg2c},\n  \"Project, \"\n)",
+            "referencedFieldIds": [
+              "fldyLh35xWk3KKl9k",
+              "fldAU1pwH1zIAxNE4",
+              "flduaZcY9KHSOCZQ7",
+              "fldWlMtKooCvjOg2c"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldfly8wfFG6xrXFa",
+          "name": "\u2699\ufe0f Fields to copy"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldAU1pwH1zIAxNE4",
+          "name": "Member ID"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl0nL1EcMdbjo1T9",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldgylpOsDdrAGtJl"
+          },
+          "id": "fldyLh35xWk3KKl9k",
+          "name": "Trackabi user"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldWlMtKooCvjOg2c",
+          "name": "Project ID"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl2BasPXKGTw3LYm",
+            "isReversed": false,
+            "prefersSingleRecordLink": true,
+            "inverseLinkFieldId": "fldV4GkGXlyFTRJVH"
+          },
+          "id": "flduaZcY9KHSOCZQ7",
+          "name": "Trackabi project"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldyLh35xWk3KKl9k",
+            "fieldIdInLinkedTable": "fldkM8hhJdzS0moPj",
+            "result": {
+              "type": "multipleRecordLinks",
+              "options": {
+                "isReversed": false,
+                "prefersSingleRecordLink": false
+              }
+            }
+          },
+          "id": "fldR0BQkB9stJCzTa",
+          "name": "Staff (Trackabi user)"
+        },
+        {
+          "type": "multipleLookupValues",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "flduaZcY9KHSOCZQ7",
+            "fieldIdInLinkedTable": "fldUVMYguZ4U6bCn0",
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldMSRawswbSoctjL",
+          "name": "Project name"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldGaLDzMqunOs0wi},\n  DATETIME_FORMAT({fldGaLDzMqunOs0wi}, \"YY-MM MMM\")\n)",
+            "referencedFieldIds": [
+              "fldGaLDzMqunOs0wi"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fld45IKpyA18xlGy0",
+          "name": "= Month"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "local",
+              "format": "l"
+            }
+          },
+          "id": "fldGaLDzMqunOs0wi",
+          "name": "Date logged"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fld6v4a99RJd8QaO9",
+          "name": "Description"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldRPQlSQU9lxbl2M",
+          "name": "Logged time",
+          "description": "Total logged time in HH:MM:SS format"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldRPQlSQU9lxbl2M},\n  VALUE(MID({fldRPQlSQU9lxbl2M}, 1, 2)) \n  + \n  (VALUE(MID({fldRPQlSQU9lxbl2M}, 4, 2)) / 60)\n)",
+            "referencedFieldIds": [
+              "fldRPQlSQU9lxbl2M"
+            ],
+            "result": {
+              "type": "number",
+              "options": {
+                "precision": 2
+              }
+            }
+          },
+          "id": "fldzSbBidaDLII4EP",
+          "name": "\u23f0 Logged time (Hours)",
+          "description": "This includes seconds:\n\nIF(\n  {Logged time},\n  VALUE(MID({Logged time}, 1, 2)) \n  + \n  (VALUE(MID({Logged time}, 4, 2)) / 60)\n  + \n  (VALUE(MID({Logged time}, 7, 2)) / 60 / 60)\n)\n\nBut their data *ignores* the seconds!?, so I dropped it."
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fldTTEqT2Xs1mQ5NT},\n    {fldXf757ohK0Hi60A}\n  ),\n  (\n    VALUE(\n      DATETIME_FORMAT(\n        DATETIME_PARSE({fldXf757ohK0Hi60A}, 'HH:mm:ss'),\n        'X'\n      )\n    )\n    -\n    VALUE(\n      DATETIME_FORMAT(\n        DATETIME_PARSE({fldTTEqT2Xs1mQ5NT}, 'HH:mm:ss'),\n        'X'\n      )\n    )\n  )\n)\n",
+            "referencedFieldIds": [
+              "fldTTEqT2Xs1mQ5NT",
+              "fldXf757ohK0Hi60A"
+            ],
+            "result": {
+              "type": "duration",
+              "options": {
+                "durationFormat": "h:mm"
+              }
+            }
+          },
+          "id": "fldVoXJJxs7yLcrBR",
+          "name": "Duration test"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldOX9NRMchtSV1lu",
+          "name": "Billable",
+          "description": "Total billable time in HH:MM:SS format"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldOX9NRMchtSV1lu},\n  VALUE(MID({fldOX9NRMchtSV1lu}, 1, 2)) \n  + \n  (VALUE(MID({fldOX9NRMchtSV1lu}, 4, 2)) / 60)\n  + \n  (VALUE(MID({fldOX9NRMchtSV1lu}, 7, 2)) / 60 / 60)\n)",
+            "referencedFieldIds": [
+              "fldOX9NRMchtSV1lu"
+            ],
+            "result": {
+              "type": "number",
+              "options": {
+                "precision": 2
+              }
+            }
+          },
+          "id": "fldY5lnfKext1m99R",
+          "name": "\u23f0 Billable time (Hours, Decimal)"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldTTEqT2Xs1mQ5NT",
+          "name": "Start time",
+          "description": "Start time in HH:MM:SS format"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldXf757ohK0Hi60A",
+          "name": "End time",
+          "description": "End time in HH:MM:SS format"
+        },
+        {
+          "type": "singleLineText",
+          "id": "flddGyTLVfMNCxThD",
+          "name": "Time type"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "{fldzSbBidaDLII4EP} * 3600",
+            "referencedFieldIds": [
+              "fldzSbBidaDLII4EP"
+            ],
+            "result": {
+              "type": "duration",
+              "options": {
+                "durationFormat": "h:mm"
+              }
+            }
+          },
+          "id": "fldnOSxy9GeHaxu58",
+          "name": "Logged time (Duration)"
+        },
+        {
+          "type": "checkbox",
+          "options": {
+            "icon": "check",
+            "color": "greenBright"
+          },
+          "id": "flduPchHYZD9S03Kg",
+          "name": "Toggle copy fields"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {flduPchHYZD9S03Kg} = 0,\n    {fldfly8wfFG6xrXFa} != \"\"\n  ),\n  \"Yes\"\n)",
+            "referencedFieldIds": [
+              "flduPchHYZD9S03Kg",
+              "fldfly8wfFG6xrXFa"
+            ],
+            "result": {
+              "type": "singleSelect",
+              "options": {
+                "choices": [
+                  {
+                    "id": "selFORMULADEFAULT",
+                    "name": "Yes",
+                    "color": "greenBright"
+                  }
+                ]
+              }
+            }
+          },
+          "id": "fldjg7NBlrpAYErQe",
+          "name": "\ud83d\udd16 Copy fields"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "'{ \"id\": \"' & {fld9Bm3dUjxRMVg5G} & '\", \"recordId\": \"' & RECORD_ID() & '\" }'",
+            "referencedFieldIds": [
+              "fld9Bm3dUjxRMVg5G"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldYsNkH3Ixoopb7q",
+          "name": "JSON Lookup for Payload"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldGaLDzMqunOs0wi},\n  DATEADD({fldGaLDzMqunOs0wi}, -MOD(WEEKDAY({fldGaLDzMqunOs0wi}) - 1, 7), 'days')\n)",
+            "referencedFieldIds": [
+              "fldGaLDzMqunOs0wi"
+            ],
+            "result": {
+              "type": "date",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                }
+              }
+            }
+          },
+          "id": "fldd1Rws8sYIZjTMd",
+          "name": "Monday that week"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldd1Rws8sYIZjTMd},\n  IF(\n    AND(\n      DATETIME_FORMAT({fldd1Rws8sYIZjTMd}, \"WW\") < 26,\n      DATETIME_FORMAT({fldd1Rws8sYIZjTMd}, \"MM\") > 6\n    ),\n    DATETIME_FORMAT({fldd1Rws8sYIZjTMd}, \"YYYY-\") & (VALUE(DATETIME_FORMAT(DATEADD({fldd1Rws8sYIZjTMd}, -5, \"weeks\"), \"WW\")) + 5),\n    DATETIME_FORMAT({fldd1Rws8sYIZjTMd}, \"YYYY-WW\")\n  )\n)",
+            "referencedFieldIds": [
+              "fldd1Rws8sYIZjTMd"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldkPJIMPNaRrdRY8",
+          "name": "= Week"
+        },
+        {
+          "type": "rollup",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "flduaZcY9KHSOCZQ7",
+            "fieldIdInLinkedTable": "fldSUcARAPdVXq4Ve",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fld0dVzZq6FMtXOGx",
+          "name": "Project record ID (PM)"
+        },
+        {
+          "type": "rollup",
+          "options": {
+            "isValid": true,
+            "recordLinkFieldId": "fldyLh35xWk3KKl9k",
+            "fieldIdInLinkedTable": "fldee0XOc7H5KiRwH",
+            "referencedFieldIds": [],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldCwHzMaKRI90Tou",
+          "name": "Staff record ID (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fld0dVzZq6FMtXOGx}, \n    {fldkPJIMPNaRrdRY8}\n  ),\n  \"\ud83d\ude80\" & {fld0dVzZq6FMtXOGx} & \"\ud83d\ude80 / \ud83d\uddd3\ufe0f\" & {fldkPJIMPNaRrdRY8} & \"\ud83d\uddd3\ufe0f\"\n)",
+            "referencedFieldIds": [
+              "fld0dVzZq6FMtXOGx",
+              "fldkPJIMPNaRrdRY8"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldaVUQuBAcieGHc4",
+          "name": "= Project week (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fldCwHzMaKRI90Tou}, \n    {fldkPJIMPNaRrdRY8}\n  ),\n  \"\ud83d\udc64\" & {fldCwHzMaKRI90Tou} & \"\ud83d\udc64 / \ud83d\uddd3\ufe0f\" & {fldkPJIMPNaRrdRY8} & \"\ud83d\uddd3\ufe0f\"\n)",
+            "referencedFieldIds": [
+              "fldCwHzMaKRI90Tou",
+              "fldkPJIMPNaRrdRY8"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldaZEYWc2l8iyXmz",
+          "name": "= Staff week (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fld0dVzZq6FMtXOGx}, \n    {fldCwHzMaKRI90Tou}, \n    {fld45IKpyA18xlGy0}\n  ),\n  \"\ud83d\ude80\" & {fld0dVzZq6FMtXOGx} & \"\ud83d\ude80\" & \" / \" & \n  \"\ud83d\udc64\" & {fldCwHzMaKRI90Tou} & \"\ud83d\udc64\" & \" / \" & \n  \"\ud83d\uddd3\ufe0f\" & {fld45IKpyA18xlGy0} & \"\ud83d\uddd3\ufe0f\"\n)",
+            "referencedFieldIds": [
+              "fld0dVzZq6FMtXOGx",
+              "fldCwHzMaKRI90Tou",
+              "fld45IKpyA18xlGy0"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldNcp753XVmHfFe1",
+          "name": "= Project staff month (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fldCwHzMaKRI90Tou}, \n    {fld45IKpyA18xlGy0}\n  ),\n  \"\ud83d\udc64\" & {fldCwHzMaKRI90Tou} & \"\ud83d\udc64\" & \" / \" & \n  \"\ud83d\uddd3\ufe0f\" & {fld45IKpyA18xlGy0} & \"\ud83d\uddd3\ufe0f\"\n)",
+            "referencedFieldIds": [
+              "fldCwHzMaKRI90Tou",
+              "fld45IKpyA18xlGy0"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fld6CfR2AUVXJ9wCV",
+          "name": "= Staff month (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  AND(\n    {fld0dVzZq6FMtXOGx}, \n    {fld45IKpyA18xlGy0}\n  ),\n  \"\ud83d\ude80\" & {fld0dVzZq6FMtXOGx} & \"\ud83d\ude80\" & \" / \" & \n  \"\ud83d\uddd3\ufe0f\" & {fld45IKpyA18xlGy0} & \"\ud83d\uddd3\ufe0f\"\n)",
+            "referencedFieldIds": [
+              "fld0dVzZq6FMtXOGx",
+              "fld45IKpyA18xlGy0"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldoqrl0VPqlmdfom",
+          "name": "= Project month (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "{fld0dVzZq6FMtXOGx}",
+            "referencedFieldIds": [
+              "fld0dVzZq6FMtXOGx"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldLKCKgGQYOWAcsQ",
+          "name": "= Project (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "{fldCwHzMaKRI90Tou}",
+            "referencedFieldIds": [
+              "fldCwHzMaKRI90Tou"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fld09UIp3zpZxGjhM",
+          "name": "= Staff (PM)"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "{fldMSRawswbSoctjL}",
+            "referencedFieldIds": [
+              "fldMSRawswbSoctjL"
+            ],
+            "result": {
+              "type": "singleLineText"
+            }
+          },
+          "id": "fldhwY6MgksK8XKzT",
+          "name": "\u2139\ufe0f Project name"
+        },
+        {
+          "type": "formula",
+          "options": {
+            "isValid": true,
+            "formula": "IF(\n  {fldTTEqT2Xs1mQ5NT},\n  DATETIME_PARSE(\n    DATETIME_FORMAT({fldGaLDzMqunOs0wi}, \"YYYY-MM-DD\") \n    & \" \" & \n    {fldTTEqT2Xs1mQ5NT},\n    \"YYYY-MM-DD HH:mm:ss\"\n  )\n)",
+            "referencedFieldIds": [
+              "fldTTEqT2Xs1mQ5NT",
+              "fldGaLDzMqunOs0wi"
+            ],
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "utc"
+              }
+            }
+          },
+          "id": "fldcasljQDrGhdyDx",
+          "name": "Created time (GMT)"
+        },
+        {
+          "type": "createdTime",
+          "options": {
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "friendly",
+                  "format": "LL"
+                },
+                "timeFormat": {
+                  "name": "12hour",
+                  "format": "h:mma"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "id": "fld5pNURHArNy7jkt",
+          "name": "Created in Airtable"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwEU2XPwjfLdvO4k",
+          "name": "\ud83d\udd16 Copy fields",
+          "type": "grid"
+        },
+        {
+          "id": "viw0KHdnDGOvUkON6",
+          "name": "\u2705 Toggled",
+          "type": "grid"
+        },
+        {
+          "id": "viwPaOGqGtK27o6Er",
+          "name": "Grid view",
+          "type": "grid"
+        },
+        {
+          "id": "viwKnX39f4KhezNgR",
+          "name": "\u27a1\ufe0f Sync to PM",
+          "type": "grid"
+        },
+        {
+          "id": "viwIshYcw1mvH7UL8",
+          "name": "Test",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblPvpgLHB5mTm8Yk",
+      "name": "Staff",
+      "primaryFieldId": "fldj98sJb8cpJcLu7",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldj98sJb8cpJcLu7",
+          "name": "Name"
+        },
+        {
+          "type": "email",
+          "id": "fldyj0tBW1k1ry0bn",
+          "name": "Email"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "sellxvjfX0CNzy2iQ",
+                "name": "CEO",
+                "color": "orangeLight1"
+              },
+              {
+                "id": "sel79b8x0EPOK0cxk",
+                "name": "Creative Director",
+                "color": "cyanLight1"
+              },
+              {
+                "id": "selAN9odyADAX2MiE",
+                "name": "Graphic Designer",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selY9AardsgOtzmGL",
+                "name": "Office Manager",
+                "color": "tealLight2"
+              },
+              {
+                "id": "sell1sFbglAXejIA5",
+                "name": "Plugin Developer",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sel7CacAZZnAmq4Kt",
+                "name": "PM",
+                "color": "greenLight2"
+              },
+              {
+                "id": "sel834zinA1U6e0GF",
+                "name": "PPC Coordinator",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selmPOQXR87QKRks8",
+                "name": "PPC Manager",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selzDmxgkvRXpYkIf",
+                "name": "Project Manager",
+                "color": "blueLight1"
+              },
+              {
+                "id": "selOXxsAt9LDBGMQf",
+                "name": "Senior Developer",
+                "color": "redLight2"
+              },
+              {
+                "id": "selT0lXWFDM20SWkk",
+                "name": "SEO Manager",
+                "color": "pinkLight2"
+              },
+              {
+                "id": "selRYyBiCRJXP8TJH",
+                "name": "SysAdmin",
+                "color": "greenLight1"
+              },
+              {
+                "id": "selkmtqUhqXSlIkPy",
+                "name": "Techinical Manager",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selX7KBv2HAl1W8gJ",
+                "name": "Technical Manager",
+                "color": "blueLight2"
+              },
+              {
+                "id": "sel5fEd43wDc6Lw2R",
+                "name": "Web Director",
+                "color": "yellowLight1"
+              },
+              {
+                "id": "selMM5zHrpb7ZjUPc",
+                "name": "Website Developer",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "sel6YUKrXQIlopz3c",
+                "name": "Community Manager",
+                "color": "yellowDark1"
+              },
+              {
+                "id": "selwxJES7fvL4I0bM",
+                "name": "Data Analyst",
+                "color": "greenBright"
+              },
+              {
+                "id": "selX9TDBl4O2zo6Zr",
+                "name": "Sales Manager",
+                "color": "tealDark1"
+              }
+            ]
+          },
+          "id": "fldmR0jjKSkYRS8K5",
+          "name": "Title"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selHSginH214R2uAQ",
+                "name": "PD",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selT6gxnL1ksvlsXe",
+                "name": "PM",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selkSXx6OFGqte0Yt",
+                "name": "GD",
+                "color": "tealLight2"
+              },
+              {
+                "id": "sel7dnjzPkdWLNt1G",
+                "name": "QA",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selBKTmDryvm3BswK",
+                "name": "WP",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "sel169oiceINlwN9m",
+                "name": "FE",
+                "color": "orangeLight2"
+              },
+              {
+                "id": "sels4OWXGF1M8ogra",
+                "name": "Support",
+                "color": "redLight2"
+              },
+              {
+                "id": "selPGZEDDIGT4uVVV",
+                "name": "AWS",
+                "color": "pinkLight2"
+              },
+              {
+                "id": "sel9hTSjjyyiUXmKD",
+                "name": "BE",
+                "color": "purpleLight2"
+              },
+              {
+                "id": "selkgFmMsB4qL1oWK",
+                "name": "Release",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selaKpNmmUx2tr3oL",
+                "name": "SEO",
+                "color": "blueLight1"
+              },
+              {
+                "id": "selAdsGA6imBoerMM",
+                "name": "PPC",
+                "color": "cyanLight1"
+              },
+              {
+                "id": "sel1nIDK2nFcFmU08",
+                "name": "TM",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selb3EteLmKfS2414",
+                "name": "ERP",
+                "color": "greenLight1"
+              },
+              {
+                "id": "selyT6m7S2WPZd2pV",
+                "name": "API",
+                "color": "yellowLight1"
+              },
+              {
+                "id": "selRMvIqd46FM9Llo",
+                "name": "Media",
+                "color": "purpleBright"
+              },
+              {
+                "id": "selqNYXtDgmnz7CPc",
+                "name": "Data Entry",
+                "color": "grayDark1"
+              },
+              {
+                "id": "selrCZ4wzHnI1ZY0h",
+                "name": "Sales",
+                "color": "orangeLight1"
+              }
+            ]
+          },
+          "id": "fldcVPSZr8fP0fhgp",
+          "name": "Capabilities"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selkybvQEmZwBoFau",
+                "name": "Hourly",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selGTt2btkEFQPs85",
+                "name": "W2 - Salary",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "sela4KZI4ERqUdcmE",
+                "name": "Salary",
+                "color": "tealLight2"
+              },
+              {
+                "id": "selYwthey3ZRHcpzA",
+                "name": "Special",
+                "color": "greenLight2"
+              }
+            ]
+          },
+          "id": "fldMUawUpqMXdZ9xa",
+          "name": "Resource"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldSb03jdWAOIj8KL",
+          "name": "Staff periods"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldtPjqy5i49TwmqE",
+          "name": "Active status"
+        },
+        {
+          "type": "multilineText",
+          "id": "fld7UJlgizDxCt7Hp",
+          "name": "Is active?"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldkUvscqwGTnNkJk",
+          "name": "Division allocations"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldHG0re4SvU6WVCv",
+          "name": "Staff record ID (Helm)"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldd1kPofizEcFCkq",
+          "name": "Earliest cost period start"
+        },
+        {
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us",
+              "format": "M/D/YYYY"
+            }
+          },
+          "id": "fldHJHdDkInB4liQ7",
+          "name": "Latest cost period end"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldrjwcrUrgsMkn5W",
+          "name": "Timezone"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldvHjdMOpozE7R9Y",
+          "name": "# hours from GMT/UTC"
+        },
+        {
+          "type": "multipleSelects",
+          "options": {
+            "choices": [
+              {
+                "id": "selOyiMuUK845eD7w",
+                "name": "Africa",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selgda5PLLkM33MN4",
+                "name": "America",
+                "color": "orangeBright"
+              },
+              {
+                "id": "selsoXUrULmBdKipk",
+                "name": "Antarctica",
+                "color": "tealDark1"
+              },
+              {
+                "id": "selfjExVExi1D7oDN",
+                "name": "Asia",
+                "color": "cyanDark1"
+              },
+              {
+                "id": "seluHWHrAe0fInYcW",
+                "name": "Atlantic",
+                "color": "grayDark1"
+              },
+              {
+                "id": "selGXLkhZk4BQWHMX",
+                "name": "Australia",
+                "color": "blueBright"
+              },
+              {
+                "id": "selY15j2PwM2DHwN1",
+                "name": "Europe",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selUSM4S6iY5Sng1B",
+                "name": "Indian and Chagossian",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selO06xiFVww2LbFh",
+                "name": "Pacific",
+                "color": "redDark1"
+              }
+            ]
+          },
+          "id": "fldvdL5wcsKGvLqqG",
+          "name": "Region"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldMmPUNXgpjYd6fV",
+          "name": "Local time"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selFORMULADEFAULT",
+                "name": "Monday",
+                "color": "grayLight2"
+              },
+              {
+                "id": "selUcqsKSl2OmRnok",
+                "name": "Tuesday",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selG0c20y0HYQIGDC",
+                "name": "Wednesday",
+                "color": "cyanLight2"
+              },
+              {
+                "id": "selKLARmAufgyNdoa",
+                "name": "Thursday",
+                "color": "tealLight2"
+              },
+              {
+                "id": "selDLyHB8B0cifyce",
+                "name": "Friday",
+                "color": "greenLight2"
+              },
+              {
+                "id": "selMCeSTS0yG7IwYk",
+                "name": "Saturday",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "seldhzTptlBPMViAT",
+                "name": "Sunday",
+                "color": "orangeLight2"
+              }
+            ]
+          },
+          "id": "fldUXbFcu3gCgQWiw",
+          "name": "Local day"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selFORMULADEFAULT",
+                "name": "Weekend",
+                "color": "tealBright"
+              },
+              {
+                "id": "sel6L1XgV1IbuyjZy",
+                "name": "Weekday",
+                "color": "purpleLight2"
+              }
+            ]
+          },
+          "id": "fldwnQqaim1EXhfat",
+          "name": "Local day type"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldAPbzqNoiW863sx",
+          "name": "Local YYYY-MM-DD"
+        },
+        {
+          "type": "multipleRecordLinks",
+          "options": {
+            "linkedTableId": "tbl0nL1EcMdbjo1T9",
+            "isReversed": false,
+            "prefersSingleRecordLink": false,
+            "inverseLinkFieldId": "fldkM8hhJdzS0moPj"
+          },
+          "id": "fldsC31Gl3TXtMXC9",
+          "name": "Trackabi users"
+        },
+        {
+          "type": "singleLineText",
+          "id": "fldOAmry6pHh6LkCx",
+          "name": "Record ID (PM)"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldCGaWfbAx6t5YLE",
+          "name": "First name"
+        },
+        {
+          "type": "multipleAttachments",
+          "options": {
+            "isReversed": false
+          },
+          "id": "fld5ufhj8j1yONZlS",
+          "name": "Avatar"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldMJrwRWm5NVXjEs",
+          "name": "[Edit staff]"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldtysLV4N6dY7jaD",
+          "name": "\ud83d\udd0d Names to match"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwkA54VUIbwdXdfs",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    },
+    {
+      "id": "tblpZ4gtGOI2WYpWA",
+      "name": "Timezones",
+      "primaryFieldId": "fldurMfpjl4mFCAYE",
+      "fields": [
+        {
+          "type": "singleLineText",
+          "id": "fldurMfpjl4mFCAYE",
+          "name": "Timezone name"
+        },
+        {
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "id": "selOyiMuUK845eD7w",
+                "name": "Africa",
+                "color": "yellowLight2"
+              },
+              {
+                "id": "selgda5PLLkM33MN4",
+                "name": "America",
+                "color": "orangeBright"
+              },
+              {
+                "id": "selsoXUrULmBdKipk",
+                "name": "Antarctica",
+                "color": "tealDark1"
+              },
+              {
+                "id": "selfjExVExi1D7oDN",
+                "name": "Asia",
+                "color": "cyanDark1"
+              },
+              {
+                "id": "seluHWHrAe0fInYcW",
+                "name": "Atlantic",
+                "color": "grayDark1"
+              },
+              {
+                "id": "selGXLkhZk4BQWHMX",
+                "name": "Australia",
+                "color": "blueBright"
+              },
+              {
+                "id": "selY15j2PwM2DHwN1",
+                "name": "Europe",
+                "color": "tealLight1"
+              },
+              {
+                "id": "selUSM4S6iY5Sng1B",
+                "name": "Indian and Chagossian",
+                "color": "blueLight2"
+              },
+              {
+                "id": "selO06xiFVww2LbFh",
+                "name": "Pacific",
+                "color": "redDark1"
+              }
+            ]
+          },
+          "id": "fldkHxS0Amc1RGxmO",
+          "name": "Region"
+        },
+        {
+          "type": "number",
+          "options": {
+            "precision": 0
+          },
+          "id": "fldHKRHdsa2P3Zb2Y",
+          "name": "# hours from GMT/UTC"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldDjAcWpmC5xyzjt",
+          "name": "GMT +-"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldeOeA0KNh8TqYuU",
+          "name": "UTC +-"
+        },
+        {
+          "type": "dateTime",
+          "options": {
+            "dateFormat": {
+              "name": "friendly",
+              "format": "LL"
+            },
+            "timeFormat": {
+              "name": "12hour",
+              "format": "h:mma"
+            },
+            "timeZone": "utc"
+          },
+          "id": "fld8LQq7JlVg0vWjL",
+          "name": "NOW() in timezone"
+        },
+        {
+          "type": "multilineText",
+          "id": "fldPfhsl5uWrAC8kN",
+          "name": "Local YYYY-MM-DD"
+        }
+      ],
+      "views": [
+        {
+          "id": "viwgZhoyUozN47t19",
+          "name": "Grid view",
+          "type": "grid"
+        }
+      ]
+    }
+  ]
+}
